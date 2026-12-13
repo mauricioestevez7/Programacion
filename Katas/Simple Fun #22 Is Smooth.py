@@ -1,0 +1,9 @@
+def is_smooth(arr):
+    n = len(arr)
+
+    if n % 2 == 1:
+        middle = arr[n // 2]
+    else:
+        middle = arr[n // 2 - 1] + arr[n // 2]
+
+    return arr[0] == arr[-1] == middle
